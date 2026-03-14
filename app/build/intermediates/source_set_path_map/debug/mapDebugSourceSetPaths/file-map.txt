@@ -1,0 +1,64 @@
+com.rickperuse.reader.app-room-runtime-2.6.1-0 C:\Users\chetu\.gradle\caches\8.9\transforms\045e3bbe7dc219400ed11897d23ba8f2\transformed\room-runtime-2.6.1\res
+com.rickperuse.reader.app-datastore-preferences-release-1 C:\Users\chetu\.gradle\caches\8.9\transforms\053096edda4db4ef4d18378c32d3298d\transformed\datastore-preferences-release\res
+com.rickperuse.reader.app-sqlite-2.4.0-2 C:\Users\chetu\.gradle\caches\8.9\transforms\072cc153d30116757796530e6388da33\transformed\sqlite-2.4.0\res
+com.rickperuse.reader.app-activity-ktx-1.9.3-3 C:\Users\chetu\.gradle\caches\8.9\transforms\0892f3ff64a11dedc371eb6525c6a900\transformed\activity-ktx-1.9.3\res
+com.rickperuse.reader.app-navigation-compose-2.8.5-4 C:\Users\chetu\.gradle\caches\8.9\transforms\097f7035a75e3994069141730aed4c20\transformed\navigation-compose-2.8.5\res
+com.rickperuse.reader.app-ui-release-5 C:\Users\chetu\.gradle\caches\8.9\transforms\14ad185a6220d21f352ac4d0d100e896\transformed\ui-release\res
+com.rickperuse.reader.app-navigation-runtime-2.8.5-6 C:\Users\chetu\.gradle\caches\8.9\transforms\14b2e8cb2d7bed1cc1dcc9305e7d5046\transformed\navigation-runtime-2.8.5\res
+com.rickperuse.reader.app-datastore-release-7 C:\Users\chetu\.gradle\caches\8.9\transforms\183d6adca161d60df943d7f1d6f3434a\transformed\datastore-release\res
+com.rickperuse.reader.app-core-runtime-2.2.0-8 C:\Users\chetu\.gradle\caches\8.9\transforms\1f59b904e43067ccc801bf705463959e\transformed\core-runtime-2.2.0\res
+com.rickperuse.reader.app-ui-geometry-release-9 C:\Users\chetu\.gradle\caches\8.9\transforms\2d4c6547f7bfcd01d9e29c9838b34cec\transformed\ui-geometry-release\res
+com.rickperuse.reader.app-material-ripple-release-10 C:\Users\chetu\.gradle\caches\8.9\transforms\2daeda323fc4b25a0447d826630adbdb\transformed\material-ripple-release\res
+com.rickperuse.reader.app-lifecycle-runtime-compose-release-11 C:\Users\chetu\.gradle\caches\8.9\transforms\31372faab9412e1f715df8f7838b534b\transformed\lifecycle-runtime-compose-release\res
+com.rickperuse.reader.app-graphics-path-1.0.1-12 C:\Users\chetu\.gradle\caches\8.9\transforms\33f499cf29e1085accf2e954c48868cb\transformed\graphics-path-1.0.1\res
+com.rickperuse.reader.app-material-icons-extended-release-13 C:\Users\chetu\.gradle\caches\8.9\transforms\3d0b3dcb6323151f20d72db796bbf458\transformed\material-icons-extended-release\res
+com.rickperuse.reader.app-lifecycle-livedata-core-2.8.7-14 C:\Users\chetu\.gradle\caches\8.9\transforms\4cf0f185c2f22e8ff355bd5a42797c4a\transformed\lifecycle-livedata-core-2.8.7\res
+com.rickperuse.reader.app-lifecycle-runtime-ktx-release-15 C:\Users\chetu\.gradle\caches\8.9\transforms\4e2d442416d79acce1acc8e17faacfb3\transformed\lifecycle-runtime-ktx-release\res
+com.rickperuse.reader.app-material3-release-16 C:\Users\chetu\.gradle\caches\8.9\transforms\519dbfe0e5f1b168444a4752ff665c48\transformed\material3-release\res
+com.rickperuse.reader.app-lifecycle-viewmodel-ktx-2.8.7-17 C:\Users\chetu\.gradle\caches\8.9\transforms\5338c054483a62264b721e2123546e31\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.rickperuse.reader.app-annotation-experimental-1.4.1-18 C:\Users\chetu\.gradle\caches\8.9\transforms\5340e5d1805a72a5e1c4517d0b410f5d\transformed\annotation-experimental-1.4.1\res
+com.rickperuse.reader.app-customview-poolingcontainer-1.0.0-19 C:\Users\chetu\.gradle\caches\8.9\transforms\559c5bb91ec3155db80c91b8b83f8285\transformed\customview-poolingcontainer-1.0.0\res
+com.rickperuse.reader.app-material-icons-core-release-20 C:\Users\chetu\.gradle\caches\8.9\transforms\615c558f843f29a5cfa0c40de8e10080\transformed\material-icons-core-release\res
+com.rickperuse.reader.app-ui-unit-release-21 C:\Users\chetu\.gradle\caches\8.9\transforms\627937f5e6b1256799a92883cfb908ca\transformed\ui-unit-release\res
+com.rickperuse.reader.app-datastore-core-release-22 C:\Users\chetu\.gradle\caches\8.9\transforms\630208994e88bfb52535ec36a208b4da\transformed\datastore-core-release\res
+com.rickperuse.reader.app-lifecycle-runtime-release-23 C:\Users\chetu\.gradle\caches\8.9\transforms\66389ef2757ab8071752548e6b091416\transformed\lifecycle-runtime-release\res
+com.rickperuse.reader.app-material-release-24 C:\Users\chetu\.gradle\caches\8.9\transforms\75f97f11163f99b677fbcfb85437f87e\transformed\material-release\res
+com.rickperuse.reader.app-ui-text-release-25 C:\Users\chetu\.gradle\caches\8.9\transforms\7c688c24a09bbd1405ffaff26b58fe28\transformed\ui-text-release\res
+com.rickperuse.reader.app-profileinstaller-1.3.1-26 C:\Users\chetu\.gradle\caches\8.9\transforms\7f8d17a99c0efb4d3ccae2e8f33bd2d6\transformed\profileinstaller-1.3.1\res
+com.rickperuse.reader.app-ui-text-google-fonts-1.7.6-27 C:\Users\chetu\.gradle\caches\8.9\transforms\808d474f21eb574cb88671181443dbf5\transformed\ui-text-google-fonts-1.7.6\res
+com.rickperuse.reader.app-sqlite-framework-2.4.0-28 C:\Users\chetu\.gradle\caches\8.9\transforms\884d1a7a9f475d3d9d1adf261e1ee98d\transformed\sqlite-framework-2.4.0\res
+com.rickperuse.reader.app-savedstate-1.2.1-29 C:\Users\chetu\.gradle\caches\8.9\transforms\885afe2d19ac3d1ded942034a58d7e11\transformed\savedstate-1.2.1\res
+com.rickperuse.reader.app-ui-tooling-data-release-30 C:\Users\chetu\.gradle\caches\8.9\transforms\8b26f78bdbe9cb9467a9bd0b1a61af97\transformed\ui-tooling-data-release\res
+com.rickperuse.reader.app-ui-util-release-31 C:\Users\chetu\.gradle\caches\8.9\transforms\8d1ffb620bafb652147baf52b0c1b2a5\transformed\ui-util-release\res
+com.rickperuse.reader.app-runtime-saveable-release-32 C:\Users\chetu\.gradle\caches\8.9\transforms\8f13d440b68a880394047b42e85ab97a\transformed\runtime-saveable-release\res
+com.rickperuse.reader.app-lifecycle-viewmodel-compose-release-33 C:\Users\chetu\.gradle\caches\8.9\transforms\95d8f448a40cdee1a5eb782536e72ed3\transformed\lifecycle-viewmodel-compose-release\res
+com.rickperuse.reader.app-runtime-release-34 C:\Users\chetu\.gradle\caches\8.9\transforms\a000b9cc8ecdd07f23bc801322819296\transformed\runtime-release\res
+com.rickperuse.reader.app-activity-compose-1.9.3-35 C:\Users\chetu\.gradle\caches\8.9\transforms\aa6ccd028817b41b041b1aeb01890103\transformed\activity-compose-1.9.3\res
+com.rickperuse.reader.app-animation-core-release-36 C:\Users\chetu\.gradle\caches\8.9\transforms\aff7fd5646da4839e130072d876574a2\transformed\animation-core-release\res
+com.rickperuse.reader.app-navigation-runtime-ktx-2.8.5-37 C:\Users\chetu\.gradle\caches\8.9\transforms\b5642d9a1bd5d6f163442fc33f7108c1\transformed\navigation-runtime-ktx-2.8.5\res
+com.rickperuse.reader.app-savedstate-ktx-1.2.1-38 C:\Users\chetu\.gradle\caches\8.9\transforms\b6d93dcc1e2ceb83b42b08bca66da8b5\transformed\savedstate-ktx-1.2.1\res
+com.rickperuse.reader.app-navigation-common-2.8.5-39 C:\Users\chetu\.gradle\caches\8.9\transforms\c782349cbb82147b713f9c1ef892908b\transformed\navigation-common-2.8.5\res
+com.rickperuse.reader.app-ui-graphics-release-40 C:\Users\chetu\.gradle\caches\8.9\transforms\caaf730f0dc225529177db72141a3b7a\transformed\ui-graphics-release\res
+com.rickperuse.reader.app-room-ktx-2.6.1-41 C:\Users\chetu\.gradle\caches\8.9\transforms\ccac211717f40106bf82f9f957d531c0\transformed\room-ktx-2.6.1\res
+com.rickperuse.reader.app-activity-1.9.3-42 C:\Users\chetu\.gradle\caches\8.9\transforms\cda66fb79f8f6ca6c3711ac0b6c22b99\transformed\activity-1.9.3\res
+com.rickperuse.reader.app-foundation-release-43 C:\Users\chetu\.gradle\caches\8.9\transforms\cf06aca012a3488b1d48f296244009a0\transformed\foundation-release\res
+com.rickperuse.reader.app-lifecycle-viewmodel-savedstate-2.8.7-44 C:\Users\chetu\.gradle\caches\8.9\transforms\cf522d68214395f47e979d3f888ab1fd\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.rickperuse.reader.app-emoji2-1.3.0-45 C:\Users\chetu\.gradle\caches\8.9\transforms\d1ce3cf0ac028bd6c192b0c9cae87b1c\transformed\emoji2-1.3.0\res
+com.rickperuse.reader.app-animation-release-46 C:\Users\chetu\.gradle\caches\8.9\transforms\d47e480a5c9f484fffa579e831ffca8e\transformed\animation-release\res
+com.rickperuse.reader.app-ui-tooling-preview-release-47 C:\Users\chetu\.gradle\caches\8.9\transforms\d497cc04f9b819f89e16a39543f1ede8\transformed\ui-tooling-preview-release\res
+com.rickperuse.reader.app-ui-tooling-release-48 C:\Users\chetu\.gradle\caches\8.9\transforms\d521d9c5b5b9980502c18c622edecb73\transformed\ui-tooling-release\res
+com.rickperuse.reader.app-core-ktx-1.15.0-49 C:\Users\chetu\.gradle\caches\8.9\transforms\d578c00375be1f13b05b9ba0de5835cc\transformed\core-ktx-1.15.0\res
+com.rickperuse.reader.app-navigation-common-ktx-2.8.5-50 C:\Users\chetu\.gradle\caches\8.9\transforms\deb702d90cc552be090af7a514212a15\transformed\navigation-common-ktx-2.8.5\res
+com.rickperuse.reader.app-foundation-layout-release-51 C:\Users\chetu\.gradle\caches\8.9\transforms\df72e323c157b170916f6885d757e783\transformed\foundation-layout-release\res
+com.rickperuse.reader.app-core-1.15.0-52 C:\Users\chetu\.gradle\caches\8.9\transforms\e984baa6d924aa6e792b23643bb79c33\transformed\core-1.15.0\res
+com.rickperuse.reader.app-startup-runtime-1.1.1-53 C:\Users\chetu\.gradle\caches\8.9\transforms\ebdfa5a1cff6e1c41a9420d4ed953c9d\transformed\startup-runtime-1.1.1\res
+com.rickperuse.reader.app-tracing-1.2.0-54 C:\Users\chetu\.gradle\caches\8.9\transforms\f33a2d2f35f0ee8e9d428a68cce9abfc\transformed\tracing-1.2.0\res
+com.rickperuse.reader.app-lifecycle-process-2.8.7-55 C:\Users\chetu\.gradle\caches\8.9\transforms\f7fd98fa33ae33c51e96b43952f98809\transformed\lifecycle-process-2.8.7\res
+com.rickperuse.reader.app-lifecycle-viewmodel-release-56 C:\Users\chetu\.gradle\caches\8.9\transforms\f933bcbc1337905f987273d8a3b49f50\transformed\lifecycle-viewmodel-release\res
+com.rickperuse.reader.app-pngs-57 C:\Users\chetu\Music\free projects\pdf-reader-android\app\build\generated\res\pngs\debug
+com.rickperuse.reader.app-resValues-58 C:\Users\chetu\Music\free projects\pdf-reader-android\app\build\generated\res\resValues\debug
+com.rickperuse.reader.app-packageDebugResources-59 C:\Users\chetu\Music\free projects\pdf-reader-android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.rickperuse.reader.app-packageDebugResources-60 C:\Users\chetu\Music\free projects\pdf-reader-android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.rickperuse.reader.app-debug-61 C:\Users\chetu\Music\free projects\pdf-reader-android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.rickperuse.reader.app-debug-62 C:\Users\chetu\Music\free projects\pdf-reader-android\app\src\debug\res
+com.rickperuse.reader.app-main-63 C:\Users\chetu\Music\free projects\pdf-reader-android\app\src\main\res

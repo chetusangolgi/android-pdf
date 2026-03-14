@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(ls \"c:/Users/chetu/Music/free projects/pdf-reader-android/\"*.bat \"c:/Users/chetu/Music/free projects/pdf-reader-android/\"gradlew*)"
+    ]
+  }
+}
